@@ -1,0 +1,42 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: #1a1a2e;
+  --foreground: #e94560;
+}
+
+body {
+  color: var(--foreground);
+  background: var(--background);
+  font-family: 'Pretendard', -apple-system, BlinkMacSystemFont, system-ui, Roboto, sans-serif;
+  overflow: hidden;
+  /* Prevent scrolling in game */
+}
+
+/* Custom Utilities for Game */
+.game-container {
+  perspective: 1000px;
+}
+
+.pixel-art {
+  image-rendering: pixelated;
+}
+
+/* Flash Effect */
+@keyframes flash {
+
+  0%,
+  100% {
+    opacity: 0;
+  }
+
+  50% {
+    opacity: 1;
+  }
+}
+
+.animate-flash {
+  animation: flash 0.2s ease-in-out;
+}
